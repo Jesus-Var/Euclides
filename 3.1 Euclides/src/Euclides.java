@@ -20,7 +20,7 @@ public class Euclides {
         System.out.print("Introduce el primer numero: ");
         int num1 = scanner.nextInt();
 
-        System.out.print("Introduce el segundo numero: ");
+        System.out.print("Introduce el segundo numero (version rama-b): ");
         int num2 = scanner.nextInt();
 
         int mcd = calcularMCD(num1, num2);
