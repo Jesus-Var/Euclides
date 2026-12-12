@@ -17,7 +17,7 @@ public class Euclides {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        System.out.print("Introduce el primer numero: ");
+        System.out.print("Introduce el primer numero (version main): ");
         int num1 = scanner.nextInt();
 
         System.out.print("Introduce el segundo numero: ");
