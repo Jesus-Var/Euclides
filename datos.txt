@@ -1,2 +1,0 @@
-Archivo inicial de datos
-Segundo dato registrado en local
